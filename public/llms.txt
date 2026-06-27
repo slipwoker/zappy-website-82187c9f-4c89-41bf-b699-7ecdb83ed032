@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://dj-82187c9f.zappy5.app
+https://example.com
 מיסטר DJ מביא את הפסקול המושלם ליום ההולדת שלכם – מוזיקה מקפיצה, ציוד הגברה מתקדם ואווירה שאי אפשר לעמוד בפניה. הפכו כל אירוע לחוויה בלתי נשכחת עם DJ מקצועי שמבין איך להרים את הרחבה. התקשרו עוד היום לתאם את האירוע המושלם!
 
 ### שירותים
-https://dj-82187c9f.zappy5.app/services
+https://example.com/services
 גלו את מגוון שירותי התקליטנות של מיסטר DJ: מערכות סאונד משובחות, תאורה חכמה ורפרטואר מוזיקלי עשיר שמותאם בדיוק ליום ההולדת שלכם. אנחנו דואגים שכל רגע יהיה מלא בקצב, אנרגיה וריקודים. לחצו לפרטים על החבילות המיוחדות שלנו.
 
 ### אודות
-https://dj-82187c9f.zappy5.app/about
+https://example.com/about
 מאחורי מיסטר DJ עומדת תשוקה אמיתית למוזיקה וליצירת רגעים מרגשים. אנחנו מתמחים בהפקת ימי הולדת סוחפים עם סאונד מוקפד, בחירת שירים מדויקת ויכולת לקרוא את הקהל בזמן אמת. קראו עוד על הסיפור שלנו ועל המחויבות להצלחת האירוע שלכם.
 
 ### צור קשר
-https://dj-82187c9f.zappy5.app/contact
+https://example.com/contact
 רוצים להזמין את מיסטר DJ לאירוע יום ההולדת הקרוב? השאירו פרטים ונחזור אליכם במהירות עם הצעה מותאמת אישית, כולל ייעוץ על סגנונות מוזיקה, ציוד ולוח זמנים. אל תחכו לרגע האחרון – צרו קשר עכשיו והבטיחו את התאריך שלכם!
 
 ### תודה שפניתם אלינו
-https://dj-82187c9f.zappy5.app/thank-you
+https://example.com/thank-you
 מיסטר DJ - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://dj-82187c9f.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://dj-82187c9f.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://dj-82187c9f.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://dj-82187c9f.zappy5.app/contact
-- Endpoint: https://dj-82187c9f.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -81,6 +81,6 @@ Entertainment & Events
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://dj-82187c9f.zappy5.app/sitemap.xml
-- Robots: https://dj-82187c9f.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://dj-82187c9f.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt

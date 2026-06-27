@@ -2,13 +2,13 @@
 
 An event DJ service focused on providing music and entertainment for various events and occasions. The brand revolves around creating memorable experiences through music, energy, and professional performance at events.
 
-Source: https://dj-82187c9f.zappy5.app
+Source: https://example.com
 
 ---
 
 ## חוגגים יום הולדת עם אנרגיה מטורפת — מיסטר DJ
 
-URL: https://dj-82187c9f.zappy5.app
+URL: https://example.com
 Description: מיסטר DJ מביא את הפסקול המושלם ליום ההולדת שלכם – מוזיקה מקפיצה, ציוד הגברה מתקדם ואווירה שאי אפשר לעמוד בפניה. הפכו כל אירוע לחוויה בלתי נשכחת עם DJ מקצועי שמבין איך להרים את הרחבה. התקשרו עוד היום לתאם את האירוע המושלם!
 
 חוגגים יום הולדת עם אנרגיה מטורפת — מיסטר DJ
@@ -384,7 +384,7 @@ Description: מיסטר DJ מביא את הפסקול המושלם ליום הה
 
 ## שירותי DJ שיהפכו את האירוע לחגיגה — מיסטר DJ
 
-URL: https://dj-82187c9f.zappy5.app/services
+URL: https://example.com/services
 Description: גלו את מגוון שירותי התקליטנות של מיסטר DJ: מערכות סאונד משובחות, תאורה חכמה ורפרטואר מוזיקלי עשיר שמותאם בדיוק ליום ההולדת שלכם. אנחנו דואגים שכל רגע יהיה מלא בקצב, אנרגיה וריקודים. לחצו לפרטים על החבילות המיוחדות שלנו.
 
 שירותי DJ שיהפכו את האירוע לחגיגה — מיסטר DJ
@@ -862,7 +862,7 @@ Description: גלו את מגוון שירותי התקליטנות של מיס�
 
 ## הכירו את היוצר של חוויות מוזיקליות — מיסטר DJ
 
-URL: https://dj-82187c9f.zappy5.app/about
+URL: https://example.com/about
 Description: מאחורי מיסטר DJ עומדת תשוקה אמיתית למוזיקה וליצירת רגעים מרגשים. אנחנו מתמחים בהפקת ימי הולדת סוחפים עם סאונד מוקפד, בחירת שירים מדויקת ויכולת לקרוא את הקהל בזמן אמת. קראו עוד על הסיפור שלנו ועל המחויבות להצלחת האירוע שלכם.
 
 הכירו את היוצר של חוויות מוזיקליות — מיסטר DJ
@@ -1297,7 +1297,7 @@ EDM, היפ-הופ, טראפ ודרופים שמקפיצים קהל צעיר ב�
 
 ## בואו נתחיל לתכנן את יום ההולדת המושלם — מיסטר DJ
 
-URL: https://dj-82187c9f.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצים להזמין את מיסטר DJ לאירוע יום ההולדת הקרוב? השאירו פרטים ונחזור אליכם במהירות עם הצעה מותאמת אישית, כולל ייעוץ על סגנונות מוזיקה, ציוד ולוח זמנים. אל תחכו לרגע האחרון – צרו קשר עכשיו והבטיחו את התאריך שלכם!
 
 בואו נתחיל לתכנן את יום ההולדת המושלם — מיסטר DJ
@@ -1629,7 +1629,7 @@ Description: רוצים להזמין את מיסטר DJ לאירוע יום הה
 
 ## מדיניות פרטיות
 
-URL: https://dj-82187c9f.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1893,7 +1893,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://dj-82187c9f.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2166,7 +2166,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://dj-82187c9f.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2458,7 +2458,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם אלינו
 
-URL: https://dj-82187c9f.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: מיסטר DJ - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
